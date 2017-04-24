@@ -2,7 +2,7 @@
 
 ### For these exercises we would be utilizing a single Virtual Machine to introduce the power of Docker 
 
-    ssh <_vm-ip-address_>.nip.io
+    ssh _vm-ip-address_.nip.io
 
 The student-ids to use for this tutorial are student01, student02, student03 ...
 
