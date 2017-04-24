@@ -31,10 +31,10 @@ Replace _XX_ with the ending two digits of the student id.
 ## Exercise 1 - Run the Minio container & front with nginx proxy
 
 ### Start the Minio container
-    docker run -d --name <_student-id_> -p <_80XX_>:9000 -v /home/<_student-id_>:/export -e VIRTUAL_HOST=<_student-id_>.<_vm-ip-address_>.nip.io -e VIRTUAL_PROTO=http minio/minio server /export 
+    docker run -d --name <_student-id_> -v /home/<_student-id_>:/export -e VIRTUAL_HOST=<_student-id_>.<_vm-ip-address_>.nip.io -e VIRTUAL_PROTO=http minio/minio server /export 
 
 ### Start a Nginx reverse proxy to expose a port externally
-    docker run -d --name <_proxyXX_> -v /var/run/docker.sock:/tmp/docker.sock:ro --link <_student-id_> -p <_90XX_>:80 -e VIRTUAL_PORT=<_80XX_> jwilder/nginx-proxy
+    docker run -d --name <_proxyXX_> -v /var/run/docker.sock:/tmp/docker.sock:ro -p <_90XX_>:80 -e VIRTUAL_PORT=9000 jwilder/nginx-proxy
 
 ### Obtain the AccessKey and SecretKey to log onto Minio
     docker logs <_student-id_>
