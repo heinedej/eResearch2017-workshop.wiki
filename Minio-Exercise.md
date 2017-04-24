@@ -13,16 +13,19 @@ Replace _XX_ with the ending two digits of the student id.
 
 
 ### Add the GPG key
-    sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
+    curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
 ### Add an entry for the Docker repo
-    sudo echo "deb https://apt.dockerproject.org/repo ubuntu-xenial main" | sudo tee /etc/apt/sources.list.d/docker.list
+    sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"
 
 ### Update package index
     sudo apt-get update
 
 ### Install Docker and extra packages (to support aufs)
-    sudo apt install docker-engine linux-image-extra-$(uname -r) linux-image-extra-virtual
+    sudo apt-get install docker-ce linux-image-extra-$(uname -r) linux-image-extra-virtual
 
 
 ## Exercise 1 - Run the Minio container & front with nginx proxy
