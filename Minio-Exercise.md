@@ -2,7 +2,7 @@
 
 ### For these exercises we would be utilizing a single Virtual Machine to introduce the power of Docker 
 
-    ssh vm-ip-address.nip.io
+    ssh vm-ip-address
 
 The student-ids to use for this tutorial are student01, student02, student03 ...
 
@@ -28,16 +28,19 @@ Replace 99 with the ending two digits of the student id.
     sudo apt-get install docker-ce linux-image-extra-$(uname -r) linux-image-extra-virtual
 
 
-## Exercise 1 - Run the Minio container & front with nginx proxy
+## Exercise 1 - Create a volume and run Minio
+
+### Create Docker volume 
+    docker volume create student99
+
+### Examine the detail of the newly created volume
+    docker volume inspect student99
 
 ### Start the Minio container
-    docker run -d --name student99 -v /home/student99:/export -e VIRTUAL_HOST=student99.vm-ip-address.nip.io -e VIRTUAL_PROTO=http minio/minio server /export 
-
-### Start a Nginx reverse proxy to expose a port externally
-    docker run -d --name proxy99 -v /var/run/docker.sock:/tmp/docker.sock:ro -p 9099:80 -e VIRTUAL_PORT=9000 jwilder/nginx-proxy
+    docker run -d --name student99 -v student99:/export -p8991:9000 minio/minio server /export
 
 ### Obtain the AccessKey and SecretKey to log onto Minio
     docker logs student99
 
 ### Log onto Minio server using the dynamic IP address
-    http://student99.154.114.10.182.nip.io:9099/
+    http://vm-ip-address:8991/
