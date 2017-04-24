@@ -1,8 +1,8 @@
-``## Welcome to the Docker container tutorial wiki!
+## Welcome to the Docker container tutorial wiki!
 
 ### For these exercises we would be utilizing a single Virtual Machine to introduce the power of Docker 
 
-    **ssh vm-ip-address.nip.io**
+    ssh vm-ip-address.nip.io
 
 The student-ids to use for this tutorial are student01, student02, student03 ...
 
