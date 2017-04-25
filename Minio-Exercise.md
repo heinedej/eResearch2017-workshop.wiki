@@ -47,6 +47,7 @@ The student-ids to use for this tutorial are student01, student02, student03 ...
 
 ### Use a s3cmd container to list and create contents
 Copy the s3cfg file to home directory and name it .s3cfg
+
     cp ~/eResearch2017-workshop/minio/s3cfg ~/.s3cfg
 
 ### Use the s3cmd container to list buckets and contents
