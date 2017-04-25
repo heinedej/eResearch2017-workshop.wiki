@@ -6,7 +6,7 @@
 
 The student-ids to use for this tutorial are student01, student02, student03 ...
 
-**Replace 99 with the ending two digits of the student id.**
+**Replace 99 with the two digits fron your student id.**
 
 
 ## NB! The next four steps up to and including 'Install Docker and extra packages' have already been completed and are for information only
