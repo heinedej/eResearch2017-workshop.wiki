@@ -17,9 +17,9 @@ Replace 99 with the ending two digits of the student id.
 
 ### Add an entry for the Docker repo
     sudo add-apt-repository \
-   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-   $(lsb_release -cs) \
-   stable"
+    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+    $(lsb_release -cs) \
+    stable"
 
 ### Update package index
     sudo apt-get update
@@ -44,3 +44,15 @@ Replace 99 with the ending two digits of the student id.
 
 ### Log onto Minio server using the dynamic IP address
     http://vm-ip-address:8991/
+
+### Use a s3cmd container to list and create contents
+Copy the s3cfg file to home directory and name it .s3cfg
+    cp ~/eResearch2017-workshop/minio/s3cfg ~/.s3cfg
+
+### Use the s3cmd container to list buckets and contents
+    docker run -ti -v ~/.s3cfg:/root/.s3cfg garland/docker-s3cmd s3cmd ls s3://
+    docker run -ti -v ~/.s3cfg:/root/.s3cfg garland/docker-s3cmd s3cmd ls s3://bucket1
+
+### Use the s3cmd container to create content
+    docker run -ti -v ~/.s3cfg:/root/.s3cfg garland/docker-s3cmd s3cmd mb s3://bucket2
+    
