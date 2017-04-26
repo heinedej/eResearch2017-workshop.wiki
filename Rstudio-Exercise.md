@@ -14,7 +14,16 @@ The student-ids to use for this tutorial are student01, student02, student03 ...
 ### Build the docker image based on the content of the Dockerfile
     docker build -t student99/rstudio:workshop .
 
+    Cancel process after a few seconds as it will run a very long time.
+
 ### Instructor will demonstrate pushing an image to Docker Hub
-    docker build -t heinedej/rstudio:workshop .
+    docker build -t heinedej/rstudio:live .
     docker login
-    docker push heinedej/rstudio:workshop .
+    docker push heinedej/rstudio:live .
+
+### Start the Rstudio container
+    docker run -d --name student99 -p 8799:8787 -e ROOT=TRUE heinedej/rstudio:workshop
+
+### Navigate to http://vm-ip-address:8799 and login using rstudio:rstudio
+
+### Load and execute some of the R scripts to generate output
