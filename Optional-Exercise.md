@@ -1,14 +1,14 @@
-cd eResearch2017-workshop/minio
+    cd ~/eResearch2017-workshop/minio
 
-more docker-compose.yaml
+    more docker-compose.yaml
 
-docker stack deploy --compose-file=docker-compose.yaml minio_stack
+    docker stack deploy --compose-file=docker-compose.yaml minio_stack
 
-docker service ls
+    docker service ls
 
-docker service ps minio_stack_minio1
+    docker service ps minio_stack_minio9901
 
-Browse to http://hostname.domainname:9001
+### Browse to http://hostname.domainname:8991
 
-Log in using MINIO_ACCESS_KEY: AKIAIOSFODNN7EXAMPLE,
+#### Log in using MINIO_ACCESS_KEY: AKIAIOSFODNN7EXAMPLE,
     MINIO_SECRET_KEY: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
