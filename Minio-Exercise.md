@@ -3,7 +3,17 @@
 ### For these exercises we would be utilizing a single Virtual Machine to introduce the power of Docker 
 
     ssh vm-ip-address
-
+    sudo su - student99
+    docker run -ti centos bash
+    yum list
+    exit
+    docker run -ti opensuse bash
+    zypper ls
+    exit
+    docker run -ti alpine sh
+    apk stats
+    exit
+    
 The student-ids to use for this tutorial are student01, student02, student03 ...
 
 **Replace 99 with the two digits fron your student id.**
