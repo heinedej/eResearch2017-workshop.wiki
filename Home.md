@@ -6,4 +6,4 @@ Welcome to the eResearch2017-workshop wiki!
 
 [03 Final Exercise](https://github.com/heinedej/eResearch2017-workshop/wiki/Linking-Github,-Zenodo-and-ORCID)
 
-[04 Optional Exercise (Docker Swarm)](1)
+[04 Optional Exercise (Docker Swarm)](https://github.com/heinedej/eResearch2017-workshop/wiki/Optional-Exercise)
