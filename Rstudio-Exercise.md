@@ -8,6 +8,9 @@ The student-ids to use for this tutorial are student01, student02, student03 ...
 
 **Replace 99 with the two digits fron your student id.**
 
+### Clone the GitHub repository
+    git clone https://github.com/heinedej/eResearch2017-workshop.git
+
 ### Change to the rstudio directory
     cd ~/eResearch2017-workshop/rstudio 
 
