@@ -8,7 +8,7 @@
 
     docker service ps minio_stack_minio9901
 
-### Browse to http://hostname.domainname:8991
+### Browse to http://vm-ip-address:8991
 
 #### Log in using MINIO_ACCESS_KEY: AKIAIOSFODNN7EXAMPLE,
     MINIO_SECRET_KEY: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
