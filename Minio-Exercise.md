@@ -3,6 +3,8 @@
 ### For these exercises we would be utilizing a single Virtual Machine to introduce the power of Docker 
 
     ssh vm-ip-address
+
+### Since we login using a single certificate to login 
     sudo su - student99
     docker run -ti centos bash
     yum list
