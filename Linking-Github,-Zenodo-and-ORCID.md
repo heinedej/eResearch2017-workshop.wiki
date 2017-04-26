@@ -8,4 +8,4 @@
 
 [GitHub guide - Making your code citable](https://guides.github.com/activities/citable-code/)
 
-### For this workshop the tools worked just great. Should large datasets be required for the scientific process, perhaps a solution such as [Git LFS](https://git-lfs.github.com/) would be much more appropriate, although that is a workshop for some other time:-)
+### For this workshop the tools worked just great. Should larger datasets be required for the scientific process, perhaps a solution such as [Git LFS](https://git-lfs.github.com/) would be much more appropriate, although that sounds like a workshop for some other time...
